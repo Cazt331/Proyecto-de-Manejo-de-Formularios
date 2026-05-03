@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Registro de Eventos</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Registro de Evento</h1>
+      <form id="registroEvento">
+        <label for="nombre">Nombre completo:</label>
+        <input type="text" id="nombre" name="nombre" />
+        <span class="error-msg" id="error-nombre"></span>
+
+        <label for="correo">Correo electrónico:</label>
+        <input type="email" id="correo" name="correo" />
+        <span class="error-msg" id="error-correo"></span>
+
+        <label for="telefono">Teléfono (10 dígitos):</label>
+        <input type="tel" id="telefono" name="telefono" />
+        <span class="error-msg" id="error-telefono"></span>
+
+        <div class="section">
+          <label>Intereses (selecciona al menos uno):</label>
+          <label class="check-label"
+            ><input type="checkbox" name="intereses" value="tecnología" />
+            Tecnología</label
+          >
+          <label class="check-label"
+            ><input type="checkbox" name="intereses" value="negocios" />
+            Negocios</label
+          >
+          <label class="check-label"
+            ><input type="checkbox" name="intereses" value="arte" /> Arte</label
+          >
+          <span class="error-msg" id="error-intereses"></span>
+        </div>
+
+        <div class="section">
+          <label>Horario preferido:</label>
+          <label class="radio-label"
+            ><input type="radio" name="horario" value="mañana" /> Mañana</label
+          >
+          <label class="radio-label"
+            ><input type="radio" name="horario" value="tarde" /> Tarde</label
+          >
+          <label class="radio-label"
+            ><input type="radio" name="horario" value="noche" /> Noche</label
+          >
+          <span class="error-msg" id="error-horario"></span>
+        </div>
+
+        <label for="fecha">Fecha del evento:</label>
+        <input type="date" id="fecha" name="fecha" />
+        <span class="error-msg" id="error-fecha"></span>
+
+        <label for="hora">Hora preferida:</label>
+        <input type="time" id="hora" name="hora" />
+
+        <label for="archivo">Documento de identificación (opcional):</label>
+        <input
+          type="file"
+          id="archivo"
+          name="archivo"
+          accept=".pdf,.jpg,.png"
+        />
+
+        <button type="submit">Registrarse</button>
+      </form>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
